@@ -1,0 +1,9 @@
+{
+  "checked_on": "2026-11-11",
+  "platform": "claude",
+  "core": "ue57_claude",
+  "behavior_scope": "Bounded synthetic writing checks; no native Claude model or live application certification",
+  "source_sha256": {
+    "ue57": "6a2827fecffc2cb15e5125ac7e052b004c970f3da80beb44289a1abfd22249f8"
+  }
+}
